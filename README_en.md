@@ -28,10 +28,10 @@ For interactive editing, SVG/PPTX conversion, batch workflows, and publication e
 ## Features
 
 - Figure-by-figure iteration: by default, the skill structures prompts and outputs around one scientific figure at a time, making layout, labels, and style easier to review. Multi-figure work can be generated figure by figure.
-- Official SciDraw backend: direct API generation uses `SCIDRAW_API_KEY` and the included standard-library Python client.
+- Official SciDraw AI backend: direct API generation uses `SCIDRAW_API_KEY` and the included standard-library Python client.
 - Browser fallback: without an API key, use the SciDraw AI online drawing workflow.
 - No provider confusion: another image backend is used only when the user explicitly requests it.
-- Scientific use cases: roadmaps, mechanisms, method flows, research frameworks, model diagrams, and graphical abstract drafts.
+- Scientific use cases: roadmaps, mechanisms, method flows, research frameworks, model diagrams, and graphical abstracts.
 - Source-aware prompting: when users provide source figures, labels, axes, or screenshots, the workflow can require preservation of key details.
 - Platform handoff: for editable SVG/PPTX export, PNG/PDF/TIFF export, and full project workflows, use SciDraw AI on the web.
 
@@ -57,7 +57,7 @@ For interactive editing, SVG/PPTX conversion, batch workflows, and publication e
 - Paper graphical abstracts, TOC graphics, mechanism illustrations, and method diagrams
 - Thesis, defense, teaching, and lecture visuals
 - AI architecture, data pipeline, system workflow, and experiment design diagrams
-- Turning early scientific ideas into structured visual drafts
+- Turning research ideas or experimental descriptions directly into structured scientific figures ready for pure-vector SVG/PPTX/VSDX export
 
 ## Output Structure
 

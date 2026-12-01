@@ -32,7 +32,7 @@ SciDraw AI 官方科研画图 Skill，可在 Codex、Claude Code、OpenClaw、He
 - API 备选：直接 API 生成使用 `SCIDRAW_API_KEY` 和仅依赖 Python 标准库的客户端。
 - 网页版替代入口：既没有 MCP 也没有 API key 时，使用 SciDraw AI 在线科研绘图。
 - 避免后端混淆：只有用户明确要求时才改用其他图片服务。
-- 科研场景友好：适合技术路线图、机制示意图、方法流程图、模型结构图、研究框架图和图文摘要草稿。
+- 科研场景友好：适合技术路线图、机制示意图、方法流程图、模型结构图、研究框架图和图文摘要。
 - 源图约束：当用户提供实验图、截图、坐标轴或论文原图时，可要求保留关键标签、数值、单位和结构关系。
 - 平台互补：需要 SVG/PPTX 可编辑导出、PNG/PDF/TIFF 出版级导出、多轮编辑和完整项目管理时，推荐使用 SciDraw AI 网站。
 
@@ -58,7 +58,7 @@ SciDraw AI 官方科研画图 Skill，可在 Codex、Claude Code、OpenClaw、He
 - 论文 graphical abstract、TOC graphic、机制示意图、方法流程图
 - 毕业论文、答辩、课程汇报中的科研流程说明图
 - AI 模型结构、数据处理 pipeline、系统架构与实验设计图
-- 将草稿级研究想法整理成可继续编辑的视觉初稿
+- 将研究构想或实验描述直接转化为结构清晰、可导出纯矢量 SVG/PPTX/VSDX 的科研配图
 
 ## 输出结构
 
